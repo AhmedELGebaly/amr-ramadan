@@ -25,6 +25,7 @@
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.png" type="image/png" sizes="64x64">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="preload" href="img/hero.jpg" as="image" fetchpriority="high">
 <link rel="preload" href="fonts/alexandria-arabic-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/ibm-plex-sans-arabic-arabic-400-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="styles.css">
@@ -35,12 +36,12 @@
 <header class="nav" id="nav">
   <div class="nav__in">
     <a class="brand" href="#top" aria-label="د. عمرو رمضان، أول الصفحة">
-      <span class="brand__mark" aria-hidden="true">ع</span>
+      <img class="brand__pic" src="img/blue-door.jpg" alt="" width="320" height="320" fetchpriority="high" decoding="async">
       <span class="brand__txt"><b>عمرو رمضان</b><i>سفير المنح</i></span>
     </a>
     <nav class="nav__links" id="navlinks" aria-label="أقسام الصفحة">
-      <a href="#impact">الأثر</a>
       <a href="#story">الحكاية</a>
+      <a href="#impact">الأثر</a>
       <a href="#ventures">اللي بناه</a>
       <a href="#honors">التكريمات</a>
       <a href="#room">البودكاست</a>
@@ -48,12 +49,10 @@
       <a href="#stage">المسرح</a>
       <a href="#giving">العطاء</a>
       <a href="#travel">السفر</a>
-      <a href="#kit">النبذة</a>
+      <a href="#gallery">لقطات</a>
     </nav>
     <a class="btn btn--sm nav__cta" href="#contact">تابعه</a>
-    <button class="nav__toggle" id="navtoggle" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="القائمة">
-      <span></span><span></span>
-    </button>
+    <button class="nav__toggle" id="navtoggle" type="button" aria-expanded="false" aria-controls="navlinks" aria-label="القائمة"><span></span><span></span></button>
   </div>
 </header>
 
@@ -61,9 +60,10 @@
 
 <!-- ============ HERO ============ -->
 <section class="hero" id="top">
-  <div class="hero__in wrap">
-    <div class="hero__text">
-    <p class="hero__route" aria-hidden="true"><b>الإسكندرية</b><i></i><b>لندن</b></p>
+  <figure class="hero__photo">
+    <img src="img/hero.jpg" alt="د. عمرو رمضان على ضفة نهر Thames في لندن، وخلفه Westminster و Big Ben" width="1320" height="1722" fetchpriority="high" decoding="async">
+  </figure>
+  <div class="hero__copy">
     <p class="pill"><span class="pill__dot" aria-hidden="true"></span>سفير المنح</p>
     <h1 class="hero__name"><span>د. عمرو</span> <span>رمضان</span></h1>
     <p class="hero__line">من مدارس حكومية في الإسكندرية <mark>لجامعة UCL في لندن</mark>.</p>
@@ -74,76 +74,76 @@
       <li>IMF Youth Fellow</li>
     </ul>
     <div class="hero__cta">
-      <a class="btn btn--light" href="#journey">شوف الرحلة</a>
-      <a class="btn btn--glass" href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener">قناته على يوتيوب <span aria-hidden="true">↗</span></a>
+      <a class="btn" href="#story">ابدأ الحكاية</a>
+      <a class="btn btn--ghost" href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener">قناته على يوتيوب <span aria-hidden="true">↗</span></a>
     </div>
-    </div>
-    <figure class="hero__video">
-      <div class="hero__frame"><iframe src="https://www.youtube-nocookie.com/embed/4k_bXuXo40U" title="My story: How one scholarship from the US embassy changed my life" loading="eager" allow="accelerometer; encrypted-media; gyroscope; picture-in-picture; fullscreen" allowfullscreen referrerpolicy="strict-origin-when-cross-origin"></iframe></div>
-      <figcaption>حكايته بصوته: <bdi>My story</bdi>، إزاي منحة واحدة من السفارة الأمريكية غيرت حياته</figcaption>
-    </figure>
+    <ul class="hero__facts">
+      <li><b>500K+</b><span>متابع على كل المنصات</span></li>
+      <li><b>10,000+</b><span>طالب في برامج Empower Hub</span></li>
+      <li><b>11 من 11</b><span>جامعة بريطانية قبلته</span></li>
+    </ul>
   </div>
 </section>
 
-<section class="under" aria-label="أرقام سريعة">
+<div class="marks" aria-label="محطات في مشواره">
+  <div class="wrap marks__in"><span>Chevening</span><span>UCL</span><span>IMF</span><span>TED</span><span>U.S. Department of State</span><span>Women Deliver</span><span>COP27</span><span>British Council</span><span>Mastercard Foundation</span><span>Erasmus+</span></div>
+</div>
+
+<!-- ============ STORY ============ -->
+<section class="sec" id="story">
   <div class="wrap">
-    <ul class="heroStats">
-      <li><b>500K+</b><span>متابع على كل المنصات</span></li>
-      <li><b>10,000+</b><span>طالب حضروا برامج Empower Hub</span></li>
-      <li><b>11 من 11</b><span>جامعة بريطانية قدّم عليها وقبلته</span></li>
-    </ul>
-    <div class="marks" aria-label="محطات في مشواره">
-      <span>Chevening</span><span>UCL</span><span>IMF</span><span>TED</span><span>U.S. Department of State</span><span>Women Deliver</span><span>COP27</span><span>British Council</span><span>Mastercard Foundation</span><span dir="ltr">Erasmus+</span>
+    <div class="story">
+      <figure class="story__photo photo">
+        <img src="img/pharmacy-graduation.jpg" alt="عمرو رمضان يوم تخرجه من كلية الصيدلة سنة 2018، بيرفع شهادة التخرج" width="771" height="937" loading="lazy" decoding="async" style="object-position:50% 20%">
+        <figcaption class="cap">تخرج الصيدلة، 2018</figcaption>
+      </figure>
+      <div class="story__copy">
+        <p class="eyebrow"><b>01</b>الحكاية</p>
+        <h2>أول واحد في عيلته يدخل الجامعة.</h2>
+        <p class="lead">عمرو من الإسكندرية. كبر في منطقة بينها وبين وسط البلد أكتر من ساعة، واتعلم في مدارس حكومية.</p>
+        <p>والده ساب المدرسة وهو عنده سبع سنين، ووالدته كملت لحد الثانوية. دخل كلية الصيدلة في جامعة الإسكندرية سنة 2013 واتخرج منها سنة 2018.</p>
+        <p>وهو عنده 18 سنة دخل برنامج Active Citizens مع British Council، وفي صيف 2016 سافر نيويورك في برنامج SUSI الممول بالكامل من وزارة الخارجية الأمريكية. ومن ساعتها والسكة ما وقفتش.</p>
+        <p class="belief">وإيمانه بسيط: التعليم الجيد حق لكل الناس في كل مكان، مش هدية ولا منحة من حد.</p>
+      </div>
+    </div>
+    <div class="mystory">
+      <figure class="mystory__video">
+        <div class="yt yt--lg"><iframe src="https://www.youtube-nocookie.com/embed/4k_bXuXo40U" title="My story: How one scholarship from the US embassy changed my life" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+      </figure>
+      <div class="mystory__copy">
+        <p class="kicker">حكايته بصوته</p>
+        <h3><bdi>My story</bdi>: إزاي منحة واحدة من السفارة الأمريكية غيرت حياته.</h3>
+        <blockquote class="quote" lang="en" dir="ltr"><p>Talent is everywhere, but access is not.</p><cite>Amr Ramadan</cite></blockquote>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ============ IMPACT ============ -->
-<section class="sec" id="impact">
+<section class="sec sec--mist" id="impact">
   <div class="wrap">
-    <header class="head">
-      <p class="eyebrow"><b>01</b>الأثر</p>
-      <h2>أرقام، ووراء كل رقم حد حلمه قرّب.</h2>
-    </header>
-    <ul class="nums">
-      <li class="num num--lead"><b>500K+</b><span>متابع على كل منصات التواصل</span></li>
-      <li class="num"><b>5.6M+</b><span>مشاهدة على قناة يوتيوب</span></li>
-      <li class="num"><b>209K</b><span>مشترك في القناة، و301 فيديو</span></li>
-      <li class="num"><b>10,000+</b><span>طالب حضروا برامج Empower Hub</span></li>
-      <li class="num"><b>50+</b><span>شريك مع Empower Hub</span></li>
-      <li class="num"><b>30+</b><span>فعالية وبرنامج</span></li>
-      <li class="num"><b>25K+</b><span>عضو في مجتمع Empower 2030 Leaders Hub</span></li>
-      <li class="num"><b>50+</b><span>كلمة في فعاليات كبيرة</span></li>
-    </ul>
-    <ul class="plat" aria-label="المتابعون على كل منصة">
-      <li><a href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener"><span>YouTube</span><b>209K</b></a></li>
-      <li><a href="https://www.facebook.com/Dr.Amr.Ramadan2030" target="_blank" rel="noopener"><span>Facebook</span><b>133K</b></a></li>
-      <li><a href="https://www.instagram.com/amrramadanedu" target="_blank" rel="noopener"><span>Instagram</span><b>83.9K</b></a></li>
-      <li><a href="https://www.linkedin.com/in/dramrramadan2030" target="_blank" rel="noopener"><span>LinkedIn</span><b>25.7K</b></a></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ============ STORY ============ -->
-<section class="sec sec--mist" id="story">
-  <div class="wrap story">
-    <div class="story__media">
-      <figure class="frame frame--portrait" data-photo="portrait" data-alt="بورتريه د. عمرو رمضان">
-        <img class="ph" src="img/places/alexandria.jpg" alt="كورنيش الإسكندرية على البحر المتوسط" width="1600" height="1066" loading="lazy" decoding="async">
-        <figcaption class="cap">كورنيش الإسكندرية</figcaption>
+    <div class="impact">
+      <figure class="impact__photo">
+        <img src="img/portrait.jpg" alt="بورتريه د. عمرو رمضان ببدلة كحلي" width="960" height="958" loading="lazy" decoding="async">
       </figure>
-      <blockquote class="quoteCard" lang="en" dir="ltr">
-        <p>Talent is everywhere, but access is not.</p>
-        <cite>Amr Ramadan</cite>
-      </blockquote>
-    </div>
-    <div class="story__copy">
-      <p class="eyebrow"><b>02</b>الحكاية</p>
-      <h2>أول واحد في عيلته يدخل الجامعة.</h2>
-      <p class="lead">عمرو من الإسكندرية، كبر في منطقة بينها وبين وسط البلد أكتر من ساعة، واتعلم في مدارس حكومية.</p>
-      <p>والده ساب المدرسة وهو عنده سبع سنين، ووالدته كملت لحد الثانوية. وهو أول واحد في العيلة يدخل الجامعة: كلية الصيدلة، جامعة الإسكندرية، من 2013 إلى 2018.</p>
-      <p>وهو عنده 18 سنة دخل برنامج Active Citizens مع British Council، وفي صيف 2016 سافر نيويورك في برنامج SUSI الممول بالكامل من وزارة الخارجية الأمريكية. ومن ساعتها والسكة ما وقفتش: Empower Hub، و IMF، و COP27، و Chevening، وماجستير بتقدير Distinction من UCL.</p>
-      <p class="belief">وإيمانه بسيط: التعليم الجيد حق لكل الناس في كل مكان، مش هدية ولا منحة من حد.</p>
+      <div class="impact__body">
+        <p class="eyebrow"><b>02</b>الأثر</p>
+        <h2>أرقام، ووراء كل رقم حد حلمه قرّب.</h2>
+        <ul class="nums">
+          <li><b>500K+</b><span>متابع على كل منصات التواصل</span></li>
+          <li><b>5.6M+</b><span>مشاهدة على قناة يوتيوب</span></li>
+          <li><b>10,000+</b><span>طالب حضروا برامج Empower Hub</span></li>
+          <li><b>301</b><span>فيديو على القناة</span></li>
+          <li><b>50+</b><span>شريك مع Empower Hub</span></li>
+          <li><b>30+</b><span>فعالية وبرنامج</span></li>
+        </ul>
+        <ul class="plat" aria-label="المتابعون على كل منصة">
+          <li><a href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener"><span>YouTube</span><b>209K</b></a></li>
+          <li><a href="https://www.facebook.com/Dr.Amr.Ramadan2030" target="_blank" rel="noopener"><span>Facebook</span><b>133K</b></a></li>
+          <li><a href="https://www.instagram.com/amrramadanedu" target="_blank" rel="noopener"><span>Instagram</span><b>83.9K</b></a></li>
+          <li><a href="https://www.linkedin.com/in/dramrramadan2030" target="_blank" rel="noopener"><span>LinkedIn</span><b>25.7K</b></a></li>
+        </ul>
+      </div>
     </div>
   </div>
 </section>
@@ -157,9 +157,12 @@
     </header>
 
     <article class="hub">
+      <figure class="hub__photo">
+        <img src="img/event.jpg" alt="د. عمرو رمضان على المسرح مع اتنين من المشاركين في فعالية شراكة" width="1350" height="1800" loading="lazy" decoding="async" style="object-position:50% 30%">
+      </figure>
       <div class="hub__copy">
-        <p class="hub__kicker">منذ أغسطس 2019 · الإسكندرية</p>
-        <h3>Empower Hub</h3>
+        <p class="kicker">منذ أغسطس 2019 · الإسكندرية</p>
+        <h3 dir="ltr">Empower Hub</h3>
         <p class="hub__slogan" lang="en" dir="ltr">Everyone deserves an Opportunity</p>
         <p>منصة EdTech ومؤسسة اجتماعية أسسها وبيديرها، بتساعد الشباب يدرسوا ويشتغلوا ويتطوعوا في المؤسسات اللي بيحلموا بيها. من برامجها أكاديمية المنح، وكورس IELTS اللي بيشرحه د. عمرو بنفسه.</p>
         <ul class="hub__nums">
@@ -169,34 +172,36 @@
         </ul>
         <a class="btn" href="https://empowerhub.net" target="_blank" rel="noopener">empowerhub.net <span aria-hidden="true">↗</span></a>
       </div>
-      <div class="hub__media" data-gallery="mosaic">
-        <figure class="shot" data-photo="empower-1" data-alt="من برامج Empower Hub" data-optional></figure>
-        <figure class="shot" data-photo="empower-2" data-alt="من برامج Empower Hub" data-optional></figure>
-        <figure class="shot" data-photo="empower-3" data-alt="من برامج Empower Hub" data-optional></figure>
-        <figure class="shot" data-photo="empower-4" data-alt="من برامج Empower Hub" data-optional></figure>
-        <div class="hub__fallback"><img class="ph" src="img/places/bibliotheca.jpg" alt="مكتبة الإسكندرية" width="1600" height="900" loading="lazy" decoding="async"><span class="cap">مكتبة الإسكندرية</span></div>
-      </div>
     </article>
 
-    <ul class="cards cards--3">
-      <li class="card">
-        <p class="card__k">2026</p>
-        <h3>Mastercard Foundation EdTech Fellowship</h3>
-        <p>اختيار Empower Hub في الدفعة التالتة من الزمالة مع EdVentures، والهدف الوصول إلى 30,000+ متعلم في تلات سنين.</p>
-      </li>
-      <li class="card">
-        <p class="card__k">209K مشترك · 301 فيديو</p>
-        <h3>قناة Amr Ramadan · سفير المنح</h3>
-        <p>على يوتيوب من مارس 2016، وعدّت 5.6M+ مشاهدة. خريطة المنح، أكاديمية المنح، وحوارات البودكاست.</p>
-        <a class="link" href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener">افتح القناة <span aria-hidden="true">↗</span></a>
-      </li>
-      <li class="card">
-        <p class="card__k">25K+ عضو</p>
-        <h3>Empower 2030 Leaders Hub</h3>
-        <p>مجتمع على Facebook أسسه عشان الفرص توصل للشباب أول بأول.</p>
-        <a class="link" href="https://www.facebook.com/Dr.Amr.Ramadan2030" target="_blank" rel="noopener">صفحته على Facebook <span aria-hidden="true">↗</span></a>
-      </li>
-    </ul>
+    <div class="trio">
+      <article class="tile tile--photo">
+        <figure class="tile__media"><img src="img/mastercard.jpg" alt="د. عمرو رمضان جنب لافتة Mastercard Foundation EdTech Fellowship و EdVentures" width="1350" height="1800" loading="lazy" decoding="async" style="object-position:70% 34%"></figure>
+        <div class="tile__body">
+          <p class="kicker">2026</p>
+          <h3>Mastercard Foundation EdTech Fellowship</h3>
+          <p>اختيار Empower Hub في الدفعة التالتة من الزمالة مع EdVentures، والهدف الوصول إلى 30,000+ متعلم في تلات سنين.</p>
+        </div>
+      </article>
+      <article class="tile tile--photo">
+        <figure class="tile__media"><img src="img/podcast-13.jpg" alt="غلاف الحلقة 13 من بودكاست تعليم وتمكين" width="1280" height="720" loading="lazy" decoding="async"></figure>
+        <div class="tile__body">
+          <p class="kicker">209K مشترك · 301 فيديو</p>
+          <h3>قناة Amr Ramadan · سفير المنح</h3>
+          <p>على يوتيوب من مارس 2016، وعدّت 5.6M+ مشاهدة. خريطة المنح، أكاديمية المنح، وحوارات البودكاست.</p>
+          <a class="link" href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener">افتح القناة <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+      <article class="tile tile--deep">
+        <div class="tile__body">
+          <p class="tile__big">25K+</p>
+          <p class="kicker">عضو</p>
+          <h3>Empower 2030 Leaders Hub</h3>
+          <p>مجتمع على Facebook أسسه عشان الفرص توصل للشباب أول بأول.</p>
+          <a class="link" href="https://www.facebook.com/Dr.Amr.Ramadan2030" target="_blank" rel="noopener">صفحته على Facebook <span aria-hidden="true">↗</span></a>
+        </div>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -209,80 +214,68 @@
     </header>
 
     <div class="feats">
-      <article class="feat">
-        <figure class="feat__media" data-photo="chevening" data-alt="د. عمرو رمضان مع منحة Chevening"><img class="ph" src="img/places/ucl.jpg" alt="UCL، لندن" width="1600" height="1200" loading="lazy" decoding="async"><figcaption class="cap">UCL، لندن</figcaption></figure>
+      <article class="feat feat--real">
+        <figure class="feat__media"><img src="img/chevening.jpg" alt="د. عمرو رمضان ماسك شهادة جنب لافتة Chevening Alumni Egypt" width="1350" height="1800" loading="lazy" decoding="async" style="object-position:60% 22%"><figcaption class="cap">Chevening Alumni Egypt</figcaption></figure>
         <div class="feat__body">
-          <p class="card__k">UK Government · ممولة بالكامل</p>
+          <p class="kicker">UK Government · ممولة بالكامل</p>
           <h3>Chevening Scholar</h3>
           <p>اتقبل في المحاولة التالتة، بعد محاولتين ما كملوش. وقدّم على 11 جامعة بريطانية واتقبل فيهم كلهم.</p>
         </div>
       </article>
-      <article class="feat">
-        <figure class="feat__media" data-photo="ucl-graduation" data-alt="حفل تخرج د. عمرو رمضان من UCL"><img class="ph" src="img/places/ioe.jpg" alt="UCL Institute of Education" width="1600" height="1200" loading="lazy" decoding="async"><figcaption class="cap">UCL Institute of Education</figcaption></figure>
+      <article class="feat feat--real">
+        <figure class="feat__media"><img src="img/ucl-graduation.jpg" alt="د. عمرو رمضان بروب وقبعة التخرج من UCL" width="1350" height="1800" loading="lazy" decoding="async" style="object-position:50% 48%"><figcaption class="cap">يوم التخرج من UCL</figcaption></figure>
         <div class="feat__body">
-          <p class="card__k">سبتمبر 2024 إلى سبتمبر 2025 · لندن</p>
+          <p class="kicker">سبتمبر 2024 إلى سبتمبر 2025 · لندن</p>
           <h3>ماجستير بتقدير Distinction من UCL</h3>
-          <p>MA Education and International Development من UCL Institute of Education. جامعة UCL التاسعة على العالم في تصنيف QS، والأولى على العالم في التعليم.</p>
+          <p>MA Education and International Development من UCL Institute of Education. جامعة UCL التاسعة على العالم في تصنيف QS، والأولى في التعليم.</p>
         </div>
       </article>
       <article class="feat">
-        <figure class="feat__media" data-photo="imf" data-alt="د. عمرو رمضان في صندوق النقد الدولي"><img class="ph" src="img/places/imf.jpg" alt="مقر IMF، واشنطن" width="1600" height="1264" loading="lazy" decoding="async"><figcaption class="cap">مقر IMF، واشنطن</figcaption></figure>
+        <figure class="feat__media"><img src="img/places/imf.jpg" alt="مقر صندوق النقد الدولي في واشنطن" width="1600" height="1264" loading="lazy" decoding="async"><figcaption class="cap">مقر IMF، واشنطن</figcaption></figure>
         <div class="feat__body">
-          <p class="card__k">أكتوبر 2022 إلى نوفمبر 2023</p>
+          <p class="kicker">أكتوبر 2022 إلى نوفمبر 2023</p>
           <h3>IMF Youth Fellow</h3>
           <p>Visiting Fellow في صندوق النقد الدولي. واحد من 30 قائد شاب اتختاروا من 4,200+ متقدم، والمصري الوحيد بينهم.</p>
         </div>
       </article>
       <article class="feat">
-        <figure class="feat__media" data-photo="cop27" data-alt="د. عمرو رمضان في COP27"><img class="ph" src="img/places/sharm.jpg" alt="البحر الأحمر، شرم الشيخ" width="1600" height="1600" loading="lazy" decoding="async"><figcaption class="cap">البحر الأحمر، شرم الشيخ</figcaption></figure>
+        <figure class="feat__media"><img src="img/places/sharm.jpg" alt="شعاب مرجانية في البحر الأحمر عند شرم الشيخ" width="1600" height="1600" loading="lazy" decoding="async"><figcaption class="cap">البحر الأحمر، شرم الشيخ</figcaption></figure>
         <div class="feat__body">
-          <p class="card__k">يوليو إلى ديسمبر 2022 · شرم الشيخ</p>
+          <p class="kicker">يوليو إلى ديسمبر 2022 · شرم الشيخ</p>
           <h3>COP27 Youth Taskforce</h3>
-          <p>مسؤول التواصل في فريق الشباب، مع COP27 President's Youth Envoy.</p>
+          <p>مسؤول التواصل في فريق الشباب، مع COP27 President&#39;s Youth Envoy.</p>
         </div>
       </article>
       <article class="feat">
-        <figure class="feat__media"><img class="ph" src="img/places/bard.jpg" alt="Bard College، نيويورك" width="1600" height="1200" loading="lazy" decoding="async"><figcaption class="cap">Bard College، نيويورك</figcaption></figure>
+        <figure class="feat__media"><img src="img/places/bard.jpg" alt="كنيسة Bard College في نيويورك" width="1600" height="1200" loading="lazy" decoding="async"><figcaption class="cap">Bard College، نيويورك</figcaption></figure>
         <div class="feat__body">
-          <p class="card__k">صيف 2016 · نيويورك</p>
+          <p class="kicker">صيف 2016 · نيويورك</p>
           <h3>SUSI Student Leader</h3>
           <p>برنامج قيادة طلابية 6 أسابيع ممول بالكامل من وزارة الخارجية الأمريكية في Bard College. التقدير: Excellent.</p>
         </div>
       </article>
       <article class="feat">
-        <figure class="feat__media"><img class="ph" src="img/places/dubai.jpg" alt="دبي، الإمارات" width="1600" height="1010" loading="lazy" decoding="async"><figcaption class="cap">دبي، الإمارات</figcaption></figure>
+        <figure class="feat__media"><img src="img/places/dubai.jpg" alt="أفق مدينة دبي وقت الغروب" width="1600" height="1010" loading="lazy" decoding="async"><figcaption class="cap">دبي، الإمارات</figcaption></figure>
         <div class="feat__body">
-          <p class="card__k">2026 · 10 سنين</p>
+          <p class="kicker">2026 · 10 سنين</p>
           <h3>الإقامة الذهبية الإماراتية</h3>
           <p>UAE Golden Visa عن فئة المبدعين. وأحلى حاجة عنده إن مهنته مكتوبة رسمي: Creative.</p>
         </div>
       </article>
     </div>
 
-    <ul class="cards cards--2 cards--plain">
-      <li class="card">
-        <p class="card__k">دفعة 2020</p>
+    <ul class="duo">
+      <li>
+        <p class="kicker">دفعة 2020</p>
         <h3>Women Deliver Young Leader</h3>
         <p>وبتلات منح صغيرة من Women Deliver درّب 50 من القيادات النسوية الشابة.</p>
       </li>
-      <li class="card">
-        <p class="card__k">زمالات وبرامج</p>
-        <h3><bdi>Nasser Fellow</bdi> · <bdi>Erasmus+</bdi> · <bdi>Active Citizens</bdi></h3>
-        <p>زميل في Nasser Youth Movement، وزيارات دراسية <bdi>Erasmus+</bdi> في 9 دول أوروبية، و British Council Active Citizens من 2013.</p>
+      <li>
+        <p class="kicker">زمالات وبرامج</p>
+        <h3>Nasser Fellow · Erasmus+ · Active Citizens</h3>
+        <p>زميل في Nasser Youth Movement، وزيارات دراسية Erasmus+ في 9 دول أوروبية، و British Council Active Citizens من 2013.</p>
       </li>
     </ul>
-
-    <div class="strip" data-gallery="strip">
-      <p class="strip__t">دروع وشهادات <small>اسحب</small></p>
-      <div class="strip__row">
-        <figure class="shot" data-photo="honor-1" data-alt="درع أو شهادة تكريم" data-optional></figure>
-        <figure class="shot" data-photo="honor-2" data-alt="درع أو شهادة تكريم" data-optional></figure>
-        <figure class="shot" data-photo="honor-3" data-alt="درع أو شهادة تكريم" data-optional></figure>
-        <figure class="shot" data-photo="honor-4" data-alt="درع أو شهادة تكريم" data-optional></figure>
-        <figure class="shot" data-photo="honor-5" data-alt="درع أو شهادة تكريم" data-optional></figure>
-        <figure class="shot" data-photo="honor-6" data-alt="درع أو شهادة تكريم" data-optional></figure>
-      </div>
-    </div>
 
     <div class="edu">
       <h3 class="edu__t">التعليم</h3>
@@ -302,43 +295,41 @@
       <p class="eyebrow"><b>05</b>البودكاست واليوتيوب</p>
       <h2>تعليم وتمكين: حوارات مع اللي وصلوا.</h2>
     </header>
-    <div class="room__top">
-      <div class="room__feat">
-        <div class="yt yt--lg"><iframe src="https://www.youtube-nocookie.com/embed/egt6EVJVjII" title="كل منح الثانوية و البكالوريوس في فيديو واحد | خريطة المنح 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-        <p class="vcard__t vcard__t--lg">كل منح الثانوية و البكالوريوس في فيديو واحد | خريطة المنح 2026</p>
-        <p class="vcard__m">الأكتر مشاهدة على القناة · 37K مشاهدة</p>
-      </div>
-      <div class="room__pod">
-        <figure class="frame frame--pod" data-photo="podcast" data-alt="من تصوير بودكاست تعليم وتمكين" data-optional></figure>
+
+    <div class="pod">
+      <figure class="pod__photo photo">
+        <img src="img/podcast.jpg" alt="د. عمرو رمضان أثناء تصوير حلقة من بودكاست تعليم وتمكين مع ضيفة الحلقة" width="1280" height="720" loading="lazy" decoding="async">
+        <figcaption class="cap">من تصوير البودكاست</figcaption>
+      </figure>
+      <div class="pod__copy">
         <span class="wave" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span>
-        <h3 class="room__h">بودكاست تعليم وتمكين</h3>
-        <p class="room__txt">بودكاست «تعليم وتمكين» على يوتيوب، 13 حلقة لحد دلوقتي. من ضيوفه Chevening Programme Manager في السفارة البريطانية بالقاهرة، وحاصلين على منح من Harvard و Oxford.</p>
+        <h3>بودكاست تعليم وتمكين</h3>
+        <p>على يوتيوب، 13 حلقة لحد دلوقتي. من ضيوفه Chevening Programme Manager في السفارة البريطانية بالقاهرة، وحاصلين على منح من Harvard و Oxford.</p>
         <a class="btn btn--light" href="https://www.youtube.com/@AmrRamadan/playlists" target="_blank" rel="noopener">اسمع البودكاست <span aria-hidden="true">↗</span></a>
+        <div class="pod__eps">
+          <a href="https://www.youtube.com/watch?v=kWf6ymRKo4o" target="_blank" rel="noopener"><img src="img/podcast-13.jpg" alt="غلاف الحلقة 13 مع Mina Fangari" width="1280" height="720" loading="lazy" decoding="async"><span>الحلقة 13 · Mina Fangari</span></a>
+          <a href="https://www.youtube.com/watch?v=yS-Cacd13BA" target="_blank" rel="noopener"><img src="img/podcast-12.jpg" alt="غلاف الحلقة 12 مع Mohamed Mashhour" width="1280" height="720" loading="lazy" decoding="async"><span>الحلقة 12 · Mohamed Mashhour</span></a>
+        </div>
       </div>
     </div>
-    <div class="vgridWrap">
-      <p class="room__t">شوف من هنا <small>اسحب</small></p>
+
+    <div class="watch">
+      <p class="room__t">الأكتر مشاهدة على القناة</p>
+      <div class="watch__feat">
+        <div class="yt yt--lg"><iframe src="https://www.youtube-nocookie.com/embed/egt6EVJVjII" title="كل منح الثانوية و البكالوريوس في فيديو واحد | خريطة المنح 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="watch__cap"><p class="vcard__t vcard__t--lg">كل منح الثانوية و البكالوريوس في فيديو واحد | خريطة المنح 2026</p><p class="vcard__m">37K مشاهدة</p></div>
+      </div>
       <ul class="vgrid">
         <li class="vcard"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/7OLl5pK9loM" title="أكاديمية المنح 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="vcard__t">أكاديمية المنح 2026</p><p class="vcard__m">35K مشاهدة</p></li>
         <li class="vcard"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/_iR8ZE8NLNI" title="أحمد فضل: حصلت على منحة ممولة بالكامل من جامعة هارفارد" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="vcard__t">أحمد فضل: حصلت على منحة ممولة بالكامل من جامعة هارفارد</p><p class="vcard__m">البودكاست، الحلقة 9 · 28K مشاهدة</p></li>
         <li class="vcard"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/jd-40Qr9hKw" title="ريم يحيى: اتقبلت في جامعة أكسفورد" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="vcard__t">ريم يحيى: اتقبلت في جامعة أكسفورد</p><p class="vcard__m">البودكاست، الحلقة 3 · 26K مشاهدة</p></li>
-        <li class="vcard"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/g3RJEOjcWaw" title="كل منح الماجستير في فيديو واحد | خريطة المنح 2026" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="vcard__t">كل منح الماجستير في فيديو واحد | خريطة المنح 2026</p><p class="vcard__m">21K مشاهدة</p></li>
-        <li class="vcard"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/tYnawV7GIAc" title="نيفين شرف: منحة الحكومة البريطانية" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="vcard__t">نيفين شرف: منحة الحكومة البريطانية</p><p class="vcard__m">البودكاست، الحلقة 11 · 16K مشاهدة</p></li>
-        <li class="vcard"><div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/9X9aM5b6kQk" title="منحة Chevening الممولة بالكامل من الحكومة البريطانية" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div><p class="vcard__t">منحة Chevening الممولة بالكامل من الحكومة البريطانية</p><p class="vcard__m">عن منحة Chevening</p></li>
       </ul>
-    </div>
-    <div class="room room--list">
-      <div class="room__vids">
-        <p class="room__t">الأكتر مشاهدة على القناة</p>
-        <ol class="vids">
-          <li><a href="https://www.youtube.com/watch?v=egt6EVJVjII" target="_blank" rel="noopener"><span class="vids__play" aria-hidden="true"></span><span class="vids__b"><b>كل منح الثانوية و البكالوريوس في فيديو واحد | خريطة المنح 2026</b><small>37K مشاهدة</small></span></a></li>
-          <li><a href="https://www.youtube.com/watch?v=7OLl5pK9loM" target="_blank" rel="noopener"><span class="vids__play" aria-hidden="true"></span><span class="vids__b"><b>أكاديمية المنح 2026</b><small>35K مشاهدة</small></span></a></li>
-          <li><a href="https://www.youtube.com/watch?v=_iR8ZE8NLNI" target="_blank" rel="noopener"><span class="vids__play" aria-hidden="true"></span><span class="vids__b"><b>أحمد فضل: حصلت على منحة ممولة بالكامل من جامعة هارفارد</b><small>البودكاست، الحلقة 9 · 28K مشاهدة</small></span></a></li>
-          <li><a href="https://www.youtube.com/watch?v=jd-40Qr9hKw" target="_blank" rel="noopener"><span class="vids__play" aria-hidden="true"></span><span class="vids__b"><b>ريم يحيى: اتقبلت في جامعة أكسفورد</b><small>البودكاست، الحلقة 3 · 26K مشاهدة</small></span></a></li>
+      <ol class="vids">
           <li><a href="https://www.youtube.com/watch?v=g3RJEOjcWaw" target="_blank" rel="noopener"><span class="vids__play" aria-hidden="true"></span><span class="vids__b"><b>كل منح الماجستير في فيديو واحد | خريطة المنح 2026</b><small>21K مشاهدة</small></span></a></li>
-        </ol>
-        <a class="link link--light" href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener">كل الفيديوهات على القناة <span aria-hidden="true">↗</span></a>
-      </div>
+          <li><a href="https://www.youtube.com/watch?v=tYnawV7GIAc" target="_blank" rel="noopener"><span class="vids__play" aria-hidden="true"></span><span class="vids__b"><b>نيفين شرف: منحة الحكومة البريطانية</b><small>البودكاست، الحلقة 11 · 16K مشاهدة</small></span></a></li>
+          <li><a href="https://www.youtube.com/watch?v=9X9aM5b6kQk" target="_blank" rel="noopener"><span class="vids__play" aria-hidden="true"></span><span class="vids__b"><b>منحة Chevening الممولة بالكامل من الحكومة البريطانية</b><small>عن منحة Chevening</small></span></a></li>
+      </ol>
+      <a class="link link--light" href="https://www.youtube.com/@AmrRamadan" target="_blank" rel="noopener">كل الفيديوهات على القناة <span aria-hidden="true">↗</span></a>
     </div>
   </div>
 </section>
@@ -355,7 +346,7 @@
       <ol class="tl">
         <li><time>2013</time><h3>الصيدلة و Active Citizens</h3><p>دخل كلية الصيدلة في جامعة الإسكندرية، وانضم وهو عنده 18 سنة لبرنامج Active Citizens مع British Council.</p></li>
         <li><time>مارس 2016</time><h3>قناة يوتيوب</h3><p>بداية القناة اللي بقت «Amr Ramadan · سفير المنح».</p></li>
-        <li><time>صيف 2016</time><h3>SUSI في نيويورك</h3><p>6 أسابيع في Bard College عن المشاركة المدنية وريادة الأعمال الاجتماعية، بتمويل كامل من وزارة الخارجية الأمريكية.</p></li>
+        <li><time>صيف 2016</time><h3>SUSI في نيويورك</h3><p>6 أسابيع في Bard College عن المشاركة المدنية وريادة الأعمال الاجتماعية.</p></li>
         <li><time>2018</time><h3>التخرج من الصيدلة</h3><p>بكالوريوس الصيدلة من جامعة الإسكندرية.</p></li>
         <li><time>أغسطس 2019</time><h3>تأسيس Empower Hub</h3><p>من الإسكندرية، عشان كل واحد ياخد فرصته.</p></li>
         <li><time>2020</time><h3>Women Deliver Young Leader</h3><p>دفعة 2020.</p></li>
@@ -364,34 +355,33 @@
       </ol>
 
       <aside class="chev">
-        <figure class="chev__media" data-photo="ucl-graduation" data-alt="د. عمرو رمضان يوم التخرج من UCL" data-optional></figure>
-        <div class="chev__body">
-          <p class="card__k">يوميات Chevening</p>
-          <h3>تلات محاولات، ونهاية بتقدير Distinction.</h3>
-          <ol class="steps">
-            <li><time>أغسطس 2023</time><span>قدّم على Chevening للمرة التالتة</span></li>
-            <li><time>ديسمبر 2023</time><span>قدّم على 11 جامعة بريطانية، واتقبل فيهم كلهم</span></li>
-            <li><time>أبريل 2024</time><span>المقابلة</span></li>
-            <li><time>يونيو 2024</time><span>الاختيار والتأشيرة</span></li>
-            <li><time>سبتمبر 2024</time><span>السفر إلى لندن</span></li>
-            <li><time>سبتمبر 2025</time><span>الرجوع إلى مصر</span></li>
-            <li><time>ديسمبر 2025</time><span>النتيجة</span></li>
-            <li class="is-end"><time>18 مايو 2026</time><span>حفل التخرج، بتقدير Distinction</span></li>
-          </ol>
-          <div class="yt yt--in"><iframe src="https://www.youtube-nocookie.com/embed/UQs5xa9lQC4" title="أغلى منحة حصلت عليها في حياتي | تكلفة دراستي في لندن بمنحة ممولة بالكامل" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
-          <p class="vcard__m">أغلى منحة حصلت عليها في حياتي | تكلفة دراستي في لندن بمنحة ممولة بالكامل</p>
-        </div>
+        <p class="kicker">يوميات Chevening</p>
+        <h3>تلات محاولات، ونهاية بتقدير Distinction.</h3>
+        <ol class="steps">
+          <li><time>أغسطس 2023</time><span>قدّم على Chevening للمرة التالتة</span></li>
+          <li><time>ديسمبر 2023</time><span>قدّم على 11 جامعة بريطانية، واتقبل فيهم كلهم</span></li>
+          <li><time>أبريل 2024</time><span>المقابلة</span></li>
+          <li><time>يونيو 2024</time><span>الاختيار والتأشيرة</span></li>
+          <li><time>سبتمبر 2024</time><span>السفر إلى لندن</span></li>
+          <li><time>سبتمبر 2025</time><span>الرجوع إلى مصر</span></li>
+          <li><time>ديسمبر 2025</time><span>النتيجة</span></li>
+          <li class="is-end"><time>18 مايو 2026</time><span>حفل التخرج، بتقدير Distinction</span></li>
+        </ol>
+        <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/UQs5xa9lQC4" title="أغلى منحة حصلت عليها في حياتي | تكلفة دراستي في لندن بمنحة ممولة بالكامل" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <p class="vcard__m">أغلى منحة حصلت عليها في حياتي | تكلفة دراستي في لندن بمنحة ممولة بالكامل</p>
       </aside>
     </div>
   </div>
 </section>
 
 <section class="band" aria-label="حفل التخرج">
-  <img class="ph" src="img/places/london.jpg" alt="قصر Westminster في لندن وقت الغروب" width="1600" height="631" loading="lazy" decoding="async">
-  <div class="band__in wrap">
-    <p class="band__k">18 مايو 2026 · لندن</p>
+  <figure class="band__photo">
+    <img src="img/london-flag.jpg" alt="د. عمرو رمضان بروب التخرج رافع علم مصر، وخلفه London Eye" width="1496" height="1800" loading="lazy" decoding="async" style="object-position:50% 62%">
+  </figure>
+  <div class="band__copy">
+    <p class="kicker">18 مايو 2026 · لندن</p>
     <p class="band__t">حفل التخرج من UCL، بتقدير Distinction.</p>
-    <p class="band__s">بعد تلات محاولات مع Chevening، و11 قبول من 11 جامعة.</p>
+    <p class="band__s">بعد تلات محاولات مع Chevening، و 11 قبول من 11 جامعة. وعلم مصر معاه قدام London Eye.</p>
   </div>
 </section>
 
@@ -403,23 +393,20 @@
       <h2>على المسرح: التعليم الجيد والاستدامة.</h2>
     </header>
     <div class="stage">
-      <figure class="frame frame--wide" data-photo="ted" data-alt="د. عمرو رمضان على مسرح TED" data-optional></figure>
-      <ul class="stage__nums">
-        <li><b>1</b><span>TED talk</span></li>
-        <li><b>5</b><span>TEDx talks</span></li>
-        <li><b>50+</b><span>كلمة في فعاليات كبيرة عن التعليم الجيد والاستدامة</span></li>
-      </ul>
+      <figure class="stage__ted photo">
+        <img src="img/ted.jpg" alt="د. عمرو رمضان بيتكلم على مسرح TED فوق السجادة الحمراء" width="1200" height="800" loading="lazy" decoding="async">
+        <figcaption class="cap">على مسرح TED</figcaption>
+      </figure>
+      <figure class="stage__vip photo">
+        <img src="img/growth-mastermind.jpg" alt="دعوة VIP باسم Amr Ramadan لفعالية Growth Mastermind في القاهرة، 31 يوليو 2026" width="1080" height="1350" loading="lazy" decoding="async">
+        <figcaption class="cap">ضيف VIP في Growth Mastermind، القاهرة، يوليو 2026</figcaption>
+      </figure>
     </div>
-    <div class="grid" data-gallery="grid">
-      <figure class="shot" data-photo="stage-1" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-      <figure class="shot" data-photo="stage-2" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-      <figure class="shot" data-photo="stage-3" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-      <figure class="shot" data-photo="stage-4" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-      <figure class="shot" data-photo="stage-5" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-      <figure class="shot" data-photo="stage-6" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-      <figure class="shot" data-photo="stage-7" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-      <figure class="shot" data-photo="stage-8" data-alt="د. عمرو رمضان يتحدث في فعالية" data-optional></figure>
-    </div>
+    <ul class="stage__nums">
+      <li><b>1</b><span>TED talk</span></li>
+      <li><b>5</b><span>TEDx talks</span></li>
+      <li><b>50+</b><span>كلمة في فعاليات كبيرة عن التعليم الجيد والاستدامة</span></li>
+    </ul>
   </div>
 </section>
 
@@ -432,18 +419,18 @@
     </header>
     <div class="give">
       <article class="give__card">
-        <p class="card__k">مبادرة المقالات المجانية · 2026</p>
+        <p class="kicker">مبادرة المقالات المجانية · 2026</p>
         <h3>كل مقالاته الفايزة، متاحة للكل.</h3>
         <p>نشر كل personal statements اللي كسب بيها، ومنها مقالات Chevening ومقالات المنحة السويدية، ومعاها محاضرات مجانية عن كتابة مقالات المنح.</p>
         <ul class="ticks">
           <li>راجع مقالات 100+ متقدم على Chevening في خمس أيام</li>
           <li>من غير أي مقابل، وما بياخدش فلوس على المراجعة</li>
         </ul>
-        <div class="yt yt--in"><iframe src="https://www.youtube-nocookie.com/embed/UklC9e6XnuQ" title="ماذا أكتب بنفسي عند التقديم للمنح الممولة بالكامل" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
+        <div class="yt"><iframe src="https://www.youtube-nocookie.com/embed/UklC9e6XnuQ" title="ماذا أكتب بنفسي عند التقديم للمنح الممولة بالكامل" loading="lazy" allow="accelerometer; clipboard-write; encrypted-media; gyroscope; picture-in-picture" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe></div>
         <p class="vcard__m vcard__m--ink">ماذا أكتب بنفسي عند التقديم للمنح الممولة بالكامل</p>
       </article>
       <article class="give__card give__card--accent">
-        <p class="card__k"><bdi>#100Dreams</bdi> · Help Bank مع <bdi>1 Billion Followers Summit</bdi></p>
+        <p class="kicker"><bdi>#100Dreams</bdi> · Help Bank مع <bdi>1 Billion Followers Summit</bdi></p>
         <h3 lang="en" dir="ltr">10,000 Learners in 2027</h3>
         <p>تعهده في التحدي:</p>
         <ul class="ticks">
@@ -451,12 +438,9 @@
           <li>يموّل أفضل 10 متعلمين، 200 دولار لكل واحد</li>
           <li>ينتج 10 حلقات بودكاست جديدة</li>
         </ul>
+        <blockquote class="quote quote--ink" lang="en" dir="ltr"><p>Ten years ago, I didn&#39;t know scholarships like Chevening, SUSI, Erasmus+ existed. Today, I want to make sure 10,000 young people do.</p><cite>Amr Ramadan</cite></blockquote>
       </article>
     </div>
-    <blockquote class="bigq" lang="en" dir="ltr">
-      <p>Ten years ago, I didn't know scholarships like Chevening, SUSI, Erasmus+ existed. Today, I want to make sure 10,000 young people do.</p>
-      <cite>Amr Ramadan</cite>
-    </blockquote>
   </div>
 </section>
 
@@ -468,35 +452,52 @@
       <h2>جواز واحد، وخريطة بتكبر.</h2>
     </header>
     <ul class="places">
-      <li class="place place--xl"><img class="ph" src="img/places/alexandria-sunset.jpg" alt="شارع في الإسكندرية وقت الغروب" width="1600" height="1200" loading="lazy" decoding="async"><div class="place__t"><b>مصر</b><span>الإسكندرية · شرم الشيخ</span></div></li>
-      <li class="place place--xl"><img class="ph" src="img/places/london.jpg" alt="قصر Westminster في لندن وقت الغروب" width="1600" height="631" loading="lazy" decoding="async"><div class="place__t"><b>المملكة المتحدة</b><span>لندن · UCL</span></div></li>
-      <li class="place"><img class="ph" src="img/places/imf.jpg" alt="مقر صندوق النقد الدولي في واشنطن" width="1600" height="1264" loading="lazy" decoding="async"><div class="place__t"><b>الولايات المتحدة</b><span>Bard College نيويورك · IMF واشنطن</span></div></li>
-      <li class="place"><img class="ph" src="img/places/dubai.jpg" alt="أفق مدينة دبي وقت الغروب" width="1600" height="1010" loading="lazy" decoding="async"><div class="place__t"><b>الإمارات</b><span>COP28 · Golden Visa</span></div></li>
-      <li class="place"><img class="ph" src="img/places/madrid.jpg" alt="شارع Gran Via في مدريد" width="1600" height="1065" loading="lazy" decoding="async"><div class="place__t"><b>إسبانيا</b><span>UYD</span></div></li>
-      <li class="place"><img class="ph" src="img/places/florence.jpg" alt="منظر عام لمدينة فلورنسا" width="1600" height="996" loading="lazy" decoding="async"><div class="place__t"><b>إيطاليا</b></div></li>
-      <li class="place"><img class="ph" src="img/places/copenhagen.jpg" alt="ميناء Nyhavn في كوبنهاجن" width="1600" height="1037" loading="lazy" decoding="async"><div class="place__t"><b>الدنمارك</b></div></li>
-      <li class="place"><img class="ph" src="img/places/chefchaouen.jpg" alt="مدينة شفشاون الزرقاء" width="1600" height="1064" loading="lazy" decoding="async"><div class="place__t"><b>المغرب</b></div></li>
-      <li class="places__plus"><b dir="ltr">Erasmus+</b><span>زيارات دراسية في 9 دول أوروبية</span></li>
+      <li class="place place--xl"><img src="img/places/alexandria-sunset.jpg" alt="شارع في الإسكندرية وقت الغروب" width="1600" height="1200" loading="lazy" decoding="async"><div class="place__t"><b>مصر</b><span>الإسكندرية · شرم الشيخ</span></div></li>
+      <li class="place place--xl"><img src="img/places/london.jpg" alt="قصر Westminster في لندن وقت الغروب" width="1600" height="631" loading="lazy" decoding="async"><div class="place__t"><b>المملكة المتحدة</b><span>لندن · UCL</span></div></li>
+      <li class="place"><img src="img/places/imf.jpg" alt="مقر صندوق النقد الدولي في واشنطن" width="1600" height="1264" loading="lazy" decoding="async"><div class="place__t"><b>الولايات المتحدة</b><span>نيويورك · واشنطن</span></div></li>
+      <li class="place"><img src="img/places/dubai.jpg" alt="أفق مدينة دبي وقت الغروب" width="1600" height="1010" loading="lazy" decoding="async"><div class="place__t"><b>الإمارات</b><span>COP28 · Golden Visa</span></div></li>
+      <li class="place"><img src="img/places/madrid.jpg" alt="شارع Gran Via في مدريد" width="1600" height="1065" loading="lazy" decoding="async"><div class="place__t"><b>إسبانيا</b><span>UYD</span></div></li>
+      <li class="place"><img src="img/places/florence.jpg" alt="منظر عام لمدينة فلورنسا" width="1600" height="996" loading="lazy" decoding="async"><div class="place__t"><b>إيطاليا</b></div></li>
+      <li class="place"><img src="img/places/copenhagen.jpg" alt="ميناء Nyhavn في كوبنهاجن" width="1600" height="1037" loading="lazy" decoding="async"><div class="place__t"><b>الدنمارك</b></div></li>
+      <li class="place"><img src="img/places/chefchaouen.jpg" alt="مدينة شفشاون الزرقاء" width="1600" height="1064" loading="lazy" decoding="async"><div class="place__t"><b>المغرب</b></div></li>
+      <li class="places__plus"><b>Erasmus+</b><span>زيارات دراسية في 9 دول أوروبية</span></li>
     </ul>
-    <div class="grid grid--travel" data-gallery="grid">
-      <figure class="shot" data-photo="travel-1" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
-      <figure class="shot" data-photo="travel-2" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
-      <figure class="shot" data-photo="travel-3" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
-      <figure class="shot" data-photo="travel-4" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
-      <figure class="shot" data-photo="travel-5" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
-      <figure class="shot" data-photo="travel-6" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
-      <figure class="shot" data-photo="travel-7" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
-      <figure class="shot" data-photo="travel-8" data-alt="د. عمرو رمضان في إحدى سفرياته" data-optional></figure>
+  </div>
+</section>
+
+<!-- ============ GALLERY ============ -->
+<section class="sec" id="gallery">
+  <div class="wrap">
+    <header class="head">
+      <p class="eyebrow"><b>10</b>لقطات</p>
+      <h2>لحظات من السكة.</h2>
+    </header>
+    <div class="masonry" id="masonry">
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: على مسرح TED"><img src="img/ted.jpg" alt="على مسرح TED" width="1200" height="800" loading="lazy" decoding="async"></button><figcaption>على مسرح TED</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: يوم التخرج من UCL"><img src="img/ucl-graduation.jpg" alt="يوم التخرج من UCL" width="1350" height="1800" loading="lazy" decoding="async"></button><figcaption>يوم التخرج من UCL</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: من تصوير بودكاست تعليم وتمكين"><img src="img/podcast.jpg" alt="من تصوير بودكاست تعليم وتمكين" width="1280" height="720" loading="lazy" decoding="async"></button><figcaption>من تصوير بودكاست تعليم وتمكين</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: بعلم مصر قدام London Eye"><img src="img/london-flag.jpg" alt="بعلم مصر قدام London Eye" width="1496" height="1800" loading="lazy" decoding="async"></button><figcaption>بعلم مصر قدام London Eye</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: مع شهادته جنب لافتة Chevening Alumni Egypt"><img src="img/chevening.jpg" alt="مع شهادته جنب لافتة Chevening Alumni Egypt" width="1350" height="1800" loading="lazy" decoding="async"></button><figcaption>مع شهادته جنب لافتة Chevening Alumni Egypt</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: لندن، وخلفه Westminster و Big Ben"><img src="img/hero.jpg" alt="لندن، وخلفه Westminster و Big Ben" width="1320" height="1722" loading="lazy" decoding="async"></button><figcaption>لندن، وخلفه Westminster و Big Ben</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: مع لافتة Mastercard Foundation EdTech Fellowship"><img src="img/mastercard.jpg" alt="مع لافتة Mastercard Foundation EdTech Fellowship" width="1350" height="1800" loading="lazy" decoding="async"></button><figcaption>مع لافتة Mastercard Foundation EdTech Fellowship</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: تخرج الصيدلة، 2018"><img src="img/pharmacy-graduation.jpg" alt="تخرج الصيدلة، 2018" width="771" height="937" loading="lazy" decoding="async"></button><figcaption>تخرج الصيدلة، 2018</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: على المسرح في فعالية شراكة"><img src="img/event.jpg" alt="على المسرح في فعالية شراكة" width="1350" height="1800" loading="lazy" decoding="async"></button><figcaption>على المسرح في فعالية شراكة</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: ضيف VIP في Growth Mastermind، القاهرة، يوليو 2026"><img src="img/growth-mastermind.jpg" alt="ضيف VIP في Growth Mastermind، القاهرة، يوليو 2026" width="1080" height="1350" loading="lazy" decoding="async"></button><figcaption>ضيف VIP في Growth Mastermind، القاهرة، يوليو 2026</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: بورتريه"><img src="img/portrait.jpg" alt="بورتريه" width="960" height="958" loading="lazy" decoding="async"></button><figcaption>بورتريه</figcaption></figure>
+      <figure class="shot"><button type="button" class="shot__btn" aria-label="كبّر الصورة: لقطة وقت الغروب"><img src="img/sunset.jpg" alt="لقطة وقت الغروب" width="1350" height="1800" loading="lazy" decoding="async"></button><figcaption>لقطة وقت الغروب</figcaption></figure>
     </div>
   </div>
 </section>
 
 <!-- ============ KIT ============ -->
-<section class="sec" id="kit">
+<section class="sec sec--mist" id="kit">
   <div class="wrap">
-    <header class="head">
-      <p class="eyebrow"><b>10</b>النبذة</p>
-      <h2>نبذة جاهزة للمنظمين والإعلام.</h2>
+    <header class="head head--row">
+      <img class="head__pic" src="img/blue-door.jpg" alt="د. عمرو رمضان" width="320" height="320" loading="lazy" decoding="async">
+      <div>
+        <p class="eyebrow"><b>11</b>النبذة</p>
+        <h2>نبذة جاهزة للمنظمين والإعلام.</h2>
+      </div>
     </header>
     <div class="kit">
       <article class="kit__card">
@@ -515,7 +516,7 @@
 <section class="sec sec--deep sec--contact" id="contact">
   <div class="wrap">
     <header class="head head--center">
-      <p class="eyebrow"><b>11</b>تابعه</p>
+      <p class="eyebrow"><b>12</b>تابعه</p>
       <h2>الفرصة الجاية ممكن تبدأ بفيديو.</h2>
     </header>
     <ul class="socials">
@@ -538,7 +539,7 @@
     <details class="credits" lang="en" dir="ltr">
       <summary>Photo credits</summary>
       <p>Place photos are from Wikimedia Commons, cropped to fit. Each name links to its source.</p>
-      <ul><li><a href="https://commons.wikimedia.org/wiki/File:Alexandria_Corniche_at_Dusk.jpg" target="_blank" rel="noopener">Alexandria at dusk</a>: Slyronit, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg" target="_blank" rel="noopener">Palace of Westminster</a>: Diliff, CC BY-SA 2.5</li><li><a href="https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_The_Corniche_of_Alexandria,_Mediterranean_Sea.jpg" target="_blank" rel="noopener">Alexandria Corniche</a>: Vyacheslav Argenberg, CC BY 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg" target="_blank" rel="noopener">Bibliotheca Alexandrina</a>: Hassan Hamdy wahidy, Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:UCL_Portico_Building.jpg" target="_blank" rel="noopener">UCL Portico</a>: LordHarris at English Wikipedia, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:UCL_Bedford_Way.jpg" target="_blank" rel="noopener">UCL Institute of Education</a>: LordHarris at English Wikipedia, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg" target="_blank" rel="noopener">IMF headquarters</a>: International Monetary Fund, Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Peces_mariposa_del_mar_Rojo_(Chaetodon_semilarvatus),_Temple,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_16.jpg" target="_blank" rel="noopener">Red Sea, Sharm El Sheikh</a>: Diego Delso, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Bard_College_-_IMG_7991.JPG" target="_blank" rel="noopener">Bard College</a>: Daderot, Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Dubai_skyline_2010_(censored_Burj_Khalifa).jpg" target="_blank" rel="noopener">Dubai skyline</a>: Jan Michael Pfeiffer (original), CC BY-SA 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:UCL_Portico_Building2.jpg" target="_blank" rel="noopener">UCL Portico at night</a>: LordHarris at English Wikipedia, CC BY-SA 3.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg" target="_blank" rel="noopener">Gran Via, Madrid</a>: Felipe Gabaldón, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Firenze_Panorama_del_Centro_con_il_Duomo_e_Palazzo_Vecchio.jpg" target="_blank" rel="noopener">Florence</a>: PROPOLI87, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg" target="_blank" rel="noopener">Nyhavn, Copenhagen</a>: Moahim, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg" target="_blank" rel="noopener">Chefchaouen</a>: Badr Rachadi, CC BY-SA 4.0</li></ul>
+      <ul><li><a href="https://commons.wikimedia.org/wiki/File:Alexandria_Corniche_at_Dusk.jpg" target="_blank" rel="noopener">Alexandria at dusk</a>: Slyronit, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg" target="_blank" rel="noopener">Palace of Westminster</a>: Diliff, CC BY-SA 2.5</li><li><a href="https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg" target="_blank" rel="noopener">IMF headquarters</a>: International Monetary Fund, Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Bard_College_-_IMG_7991.JPG" target="_blank" rel="noopener">Bard College</a>: Daderot, Public domain</li><li><a href="https://commons.wikimedia.org/wiki/File:Peces_mariposa_del_mar_Rojo_(Chaetodon_semilarvatus),_Temple,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_16.jpg" target="_blank" rel="noopener">Red Sea, Sharm El Sheikh</a>: Diego Delso, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Dubai_skyline_2010_(censored_Burj_Khalifa).jpg" target="_blank" rel="noopener">Dubai skyline</a>: Jan Michael Pfeiffer (original), CC BY-SA 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg" target="_blank" rel="noopener">Nyhavn, Copenhagen</a>: Moahim, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg" target="_blank" rel="noopener">Chefchaouen</a>: Badr Rachadi, CC BY-SA 4.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg" target="_blank" rel="noopener">Gran Via, Madrid</a>: Felipe Gabaldón, CC BY 2.0</li><li><a href="https://commons.wikimedia.org/wiki/File:Firenze_Panorama_del_Centro_con_il_Duomo_e_Palazzo_Vecchio.jpg" target="_blank" rel="noopener">Florence</a>: PROPOLI87, CC BY-SA 4.0</li></ul>
     </details>
     <a class="foot__top" href="#top">لأول الصفحة <span aria-hidden="true">↑</span></a>
   </div>
@@ -546,12 +547,12 @@
 
 <div class="lb" id="lb" hidden role="dialog" aria-modal="true" aria-label="عرض الصورة">
   <button class="lb__x" type="button" data-lb="close" aria-label="إغلاق">×</button>
-  <button class="lb__nav lb__nav--prev" type="button" data-lb="prev" aria-label="السابقة">›</button>
-  <img class="lb__img" id="lbimg" alt="">
-  <button class="lb__nav lb__nav--next" type="button" data-lb="next" aria-label="التالية">‹</button>
+  <button class="lb__nav lb__nav--prev" type="button" data-lb="prev" aria-label="السابقة">‹</button>
+  <figure class="lb__fig"><img class="lb__img" id="lbimg" alt=""><figcaption id="lbcap"></figcaption></figure>
+  <button class="lb__nav lb__nav--next" type="button" data-lb="next" aria-label="التالية">›</button>
+  <p class="lb__count" id="lbcount" aria-live="polite"></p>
 </div>
 
-<script src="img/photos.js"></script>
 <script src="script.js"></script>
 </body>
 </html>

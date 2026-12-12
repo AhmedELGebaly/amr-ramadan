@@ -18,56 +18,21 @@
   window.addEventListener('scroll', onScroll, { passive: true });
   onScroll();
 
-  /* ---------- Photos ----------
-     Every [data-photo="name"] looks for img/name.jpg.
-     Missing files never show: optional slots stay hidden, framed slots keep their designed fallback.
-     img/photos.js may list the files that exist (window.AMR_PHOTOS) so nothing missing is requested. */
-  var known = Array.isArray(window.AMR_PHOTOS) ? window.AMR_PHOTOS : null;
-  var slots = [].slice.call(doc.querySelectorAll('[data-photo]'));
-
-  function refreshGallery(g) {
-    var on = g.querySelectorAll('.shot.is-on');
-    g.classList.toggle('has-photos', on.length > 0);
-    g.setAttribute('data-count', on.length);
-    [].forEach.call(g.querySelectorAll('.shot'), function (s) { s.classList.remove('is-lead'); });
-    if (on.length && on.length % 2 === 1) on[0].classList.add('is-lead');
-  }
-
-  slots.forEach(function (el) {
-    var name = el.getAttribute('data-photo');
-    if (known && known.indexOf(name + '.jpg') === -1) return;
-    var img = new Image();
-    img.alt = el.getAttribute('data-alt') || '';
-    img.decoding = 'async';
-    img.onload = function () {
-      if (!img.naturalWidth) return;
-      el.appendChild(img);
-      requestAnimationFrame(function () {
-        el.classList.add('is-on');
-        if (el.parentNode) el.parentNode.classList.add('has-photo');
-        var g = el.closest('[data-gallery]');
-        if (g) refreshGallery(g);
-      });
-    };
-    img.onerror = function () { /* stay hidden */ };
-    img.src = 'img/' + name + '.jpg';
-  });
-
-  /* ---------- Lightbox ---------- */
+  /* ---------- Lightbox (gallery) ---------- */
   var lb = doc.getElementById('lb'), lbimg = doc.getElementById('lbimg');
-  var set = [], at = 0, lastFocus = null;
+  var lbcap = doc.getElementById('lbcap'), lbcount = doc.getElementById('lbcount');
+  var shots = [].slice.call(doc.querySelectorAll('#masonry .shot'));
+  var at = 0, lastFocus = null;
   function show(i) {
-    at = (i + set.length) % set.length;
-    lbimg.src = set[at].src;
-    lbimg.alt = set[at].alt;
+    at = (i + shots.length) % shots.length;
+    var im = shots[at].querySelector('img');
+    lbimg.src = im.currentSrc || im.src;
+    lbimg.alt = im.alt;
+    lbcap.textContent = shots[at].querySelector('figcaption').textContent;
+    lbcount.textContent = (at + 1) + ' / ' + shots.length;
   }
-  function openLb(shot) {
-    var scope = shot.closest('[data-gallery]') || doc;
-    set = [].slice.call(scope.querySelectorAll('.shot.is-on img'));
-    var i = set.indexOf(shot.querySelector('img'));
-    if (i < 0) return;
+  function openLb(i) {
     lastFocus = doc.activeElement;
-    lb.classList.toggle('is-single', set.length < 2);
     lb.hidden = false;
     doc.body.style.overflow = 'hidden';
     show(i);
@@ -79,9 +44,10 @@
     lbimg.removeAttribute('src');
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
-  doc.addEventListener('click', function (e) {
-    var shot = e.target.closest('.shot.is-on');
-    if (shot) { openLb(shot); return; }
+  shots.forEach(function (s, i) {
+    s.querySelector('.shot__btn').addEventListener('click', function () { openLb(i); });
+  });
+  lb.addEventListener('click', function (e) {
     var b = e.target.closest('[data-lb]');
     if (b) {
       var a = b.getAttribute('data-lb');
@@ -94,6 +60,17 @@
     else if (e.key === 'ArrowLeft') show(at + 1);
     else if (e.key === 'ArrowRight') show(at - 1);
   });
+  var sx = null, sy = null;
+  lb.addEventListener('touchstart', function (e) {
+    if (e.touches.length === 1) { sx = e.touches[0].clientX; sy = e.touches[0].clientY; }
+  }, { passive: true });
+  lb.addEventListener('touchend', function (e) {
+    if (sx === null) return;
+    var dx = e.changedTouches[0].clientX - sx, dy = e.changedTouches[0].clientY - sy;
+    sx = null;
+    if (Math.abs(dx) > 44 && Math.abs(dx) > Math.abs(dy) * 1.4) show(at + (dx > 0 ? 1 : -1));
+    else if (dy > 90 && Math.abs(dy) > Math.abs(dx) * 1.4) closeLb();
+  }, { passive: true });
 
   /* ---------- Copy bio ---------- */
   [].forEach.call(doc.querySelectorAll('[data-copy]'), function (btn) {
@@ -105,9 +82,6 @@
         btn.textContent = btn.getAttribute('data-done') || 'اتنسخت';
         setTimeout(function () { btn.classList.remove('is-done'); btn.textContent = label; }, 1800);
       }
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done, fallback);
-      } else fallback();
       function fallback() {
         var ta = doc.createElement('textarea');
         ta.value = text; ta.setAttribute('readonly', '');
@@ -116,26 +90,28 @@
         try { doc.execCommand('copy'); done(); } catch (err) { /* ignore */ }
         doc.body.removeChild(ta);
       }
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(done, fallback);
+      } else fallback();
     });
   });
 
   /* ---------- Reveal + scroll spy ---------- */
-  var groups = '.head,.nums>li,.plat,.story__media,.story__copy,.hub,.cards>li,.feat,.strip,.edu,.room__feat,.room__pod,.vgridWrap,.room__vids,.tl>li,.chev,.stage>*,.grid,.give__card,.bigq,.places>li,.band__in,.from__media,.from__copy,.kit__card,.socials>li,.heroStats>li,.marks';
+  var groups = '.head,.story__photo,.story__copy,.mystory,.impact,.hub,.trio>*,.feat,.duo>li,.edu,.pod__photo,.pod__copy,.watch__feat,.vgrid>li,.vids,.tl>li,.chev,.band__copy,.stage>*,.stage__nums>li,.give__card,.places>li,.shot,.kit__card,.socials>li';
   var items = [].slice.call(doc.querySelectorAll(groups));
   if (!reduce && 'IntersectionObserver' in window) {
     items.forEach(function (el) {
       el.classList.add('rv');
-      var sibs = el.parentNode.children, idx = [].indexOf.call(sibs, el);
-      if (el.matches('li')) el.style.setProperty('--d', Math.min(idx, 7) * 0.06 + 's');
+      var idx = [].indexOf.call(el.parentNode.children, el);
+      if (el.matches('li,.feat,.trio>*,.shot')) el.style.setProperty('--d', (idx % 4) * 0.07 + 's');
     });
     var io = new IntersectionObserver(function (entries) {
       entries.forEach(function (en) {
         if (en.isIntersecting) { en.target.classList.add('is-in'); io.unobserve(en.target); }
       });
-    }, { rootMargin: '0px 0px -8% 0px', threshold: 0.08 });
+    }, { rootMargin: '0px 0px -6% 0px', threshold: 0.06 });
     items.forEach(function (el) { io.observe(el); });
   }
-
   if ('IntersectionObserver' in window) {
     var map = {};
     [].forEach.call(links.querySelectorAll('a'), function (a) { map[a.getAttribute('href').slice(1)] = a; });
