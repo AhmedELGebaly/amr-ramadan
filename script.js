@@ -120,7 +120,7 @@
   });
 
   /* ---------- Reveal + scroll spy ---------- */
-  var groups = '.head,.nums>li,.plat,.story__media,.story__copy,.hub,.cards>li,.feat,.strip,.edu,.room__pod,.room__vids,.tl>li,.chev,.stage>*,.grid,.give__card,.bigq,.places>li,.kit__card,.socials>li,.heroStats>li,.marks';
+  var groups = '.head,.nums>li,.plat,.story__media,.story__copy,.hub,.cards>li,.feat,.strip,.edu,.room__feat,.room__pod,.vgridWrap,.room__vids,.tl>li,.chev,.stage>*,.grid,.give__card,.bigq,.places>li,.band__in,.from__media,.from__copy,.kit__card,.socials>li,.heroStats>li,.marks';
   var items = [].slice.call(doc.querySelectorAll(groups));
   if (!reduce && 'IntersectionObserver' in window) {
     items.forEach(function (el) {
