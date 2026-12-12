@@ -1,0 +1,107 @@
+{
+ "alexandria": {
+  "file": "img/places/alexandria.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Egypt,_Alexandria,_The_Corniche_of_Alexandria,_Mediterranean_Sea.jpg",
+  "license": "CC BY 4.0",
+  "author": "Vyacheslav Argenberg",
+  "title": "File:Egypt, Alexandria, The Corniche of Alexandria, Mediterranean Sea.jpg"
+ },
+ "alexandria-sunset": {
+  "file": "img/places/alexandria-sunset.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Alexandria_Corniche_at_Dusk.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Slyronit",
+  "title": "File:Alexandria Corniche at Dusk.jpg"
+ },
+ "bibliotheca": {
+  "file": "img/places/bibliotheca.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bibliotheca_Alexandrina_GLAM_EGY_05.jpg",
+  "license": "Public domain",
+  "author": "Hassan Hamdy wahidy",
+  "title": "File:Bibliotheca Alexandrina GLAM EGY 05.jpg"
+ },
+ "ucl": {
+  "file": "img/places/ucl.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:UCL_Portico_Building.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "LordHarris at English Wikipedia",
+  "title": "File:UCL Portico Building.jpg"
+ },
+ "ucl-night": {
+  "file": "img/places/ucl-night.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:UCL_Portico_Building2.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "LordHarris at English Wikipedia",
+  "title": "File:UCL Portico Building2.jpg"
+ },
+ "ioe": {
+  "file": "img/places/ioe.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:UCL_Bedford_Way.jpg",
+  "license": "CC BY-SA 3.0",
+  "author": "LordHarris at English Wikipedia",
+  "title": "File:UCL Bedford Way.jpg"
+ },
+ "london": {
+  "file": "img/places/london.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Palace_of_Westminster,_London_-_Feb_2007.jpg",
+  "license": "CC BY-SA 2.5",
+  "author": "Diliff",
+  "title": "File:Palace of Westminster, London - Feb 2007.jpg"
+ },
+ "imf": {
+  "file": "img/places/imf.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:IMF_building_HR.jpg",
+  "license": "Public domain",
+  "author": "International Monetary Fund",
+  "title": "File:IMF building HR.jpg"
+ },
+ "bard": {
+  "file": "img/places/bard.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Bard_College_-_IMG_7991.JPG",
+  "license": "Public domain",
+  "author": "Daderot",
+  "title": "File:Bard College - IMG 7991.JPG"
+ },
+ "sharm": {
+  "file": "img/places/sharm.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Peces_mariposa_del_mar_Rojo_(Chaetodon_semilarvatus),_Temple,_Sharm_el-Sheij,_Egipto,_2022-03-26,_DD_16.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Diego Delso",
+  "title": "File:Peces mariposa del mar Rojo (Chaetodon semilarvatus), Temple, Sharm el-Sheij, Egipto, 2022-03-26, DD 16.jpg"
+ },
+ "dubai": {
+  "file": "img/places/dubai.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Dubai_skyline_2010_(censored_Burj_Khalifa).jpg",
+  "license": "CC BY-SA 2.0",
+  "author": "Jan Michael Pfeiffer (original)",
+  "title": "File:Dubai skyline 2010 (censored Burj Khalifa).jpg"
+ },
+ "copenhagen": {
+  "file": "img/places/copenhagen.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:2018_-_Nyhavn_on_sunset.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Moahim",
+  "title": "File:2018 - Nyhavn on sunset.jpg"
+ },
+ "chefchaouen": {
+  "file": "img/places/chefchaouen.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "Badr Rachadi",
+  "title": "File:Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg"
+ },
+ "madrid": {
+  "file": "img/places/madrid.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Gran_V%C3%ADa_(Madrid)_1.jpg",
+  "license": "CC BY 2.0",
+  "author": "Felipe Gabaldón",
+  "title": "File:Gran Vía (Madrid) 1.jpg"
+ },
+ "florence": {
+  "file": "img/places/florence.jpg",
+  "source": "https://commons.wikimedia.org/wiki/File:Firenze_Panorama_del_Centro_con_il_Duomo_e_Palazzo_Vecchio.jpg",
+  "license": "CC BY-SA 4.0",
+  "author": "PROPOLI87",
+  "title": "File:Firenze Panorama del Centro con il Duomo e Palazzo Vecchio.jpg"
+ }
+}
