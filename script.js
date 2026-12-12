@@ -87,7 +87,7 @@
     });
   }
   function confetti() {
-    var colors = ['#e6c766', '#a8302a', '#2a3f8f', '#1f6b4a', '#f6f8f1'];
+    var colors = ['#d9dde3', '#e58aa2', '#2a3f8f', '#6a3384', '#ffffff'];
     for (var i = 0; i < 36; i++) {
       var c = document.createElement('i');
       c.className = 'confetti';
